@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "zelvi",
+    "slug": "zelvi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "zelvi",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tumarca.zelvi"
+    },
+    "android": {
+      "package": "com.tumarca.zelvi"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": []
+  }
+}
